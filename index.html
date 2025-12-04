@@ -8,7 +8,13 @@
 
 <body>
 	<header>
+       
+        <video class="header-video" autoplay loop muted playsinline>
+            <source src="week2 video.mp4" type="video/mp4">
+        </video>
+
 		<h1> Suyog Baniya kaji </h1>
+
 		<nav>
 		<ul>
 			<li>
@@ -18,8 +24,6 @@
 			</li>
 		</ul>
 		</nav>
-
-		
 	</header>
 
 	<section id="ABOUT">
@@ -27,28 +31,39 @@
 	<p> Hello my name Doffy. I am good boy of herald college KTM. </p>
 	</section>
 
-
+	
 	<section id="PROJECTS">
 	<h2> MY PROJECTS </h2>
-	<img src="https://images-cdn.ubuy.co.in/66a21a69f72ba832510697e2-yellowv-j-cole-poster-love-yourz-music.jpg" alt="Girl in a jacket" width="500" height="600">
 
+	
+	<img src="https://images-cdn.ubuy.co.in/66a21a69f72ba832510697e2-yellowv-j-cole-poster-love-yourz-music.jpg" alt="J. Cole Poster">
+	<h3> FOREST HILLS DRIVE </h3>
+	<p> “Love Yourz” is a song by J. Cole from the album 2014 Forest Hills Drive. A reminder from J. Cole that no life is better than yourz.</p>
 
-	<h3> FOREST HILLS DRIVE> </h3>
-	<p> “Love Yourz” is a song by J. Cole from the album 2014 Forest Hills Drive (released in 2014). A reminder from j.cole that no life is better than yourz.</p>
+	
+	<img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk_O6GnlRNDU_UHBnkUhtFhuaC3zUcMYsHHA&s alt="Juice WRLD Album" style="width:300px;">
+	<h3> LEGENDS NEVER DIE </h3>
+	<p> A tribute project showcasing Juice WRLD’s legacy with music, visuals, and emotional storytelling.</p>
+
+	
+	<img src=https://image.isu.pub/220206091235-68bc79338cde33bf9c94be8515c32b85/jpg/page_1_thumb_large.jpg alt="Anime Project" style="width:300px;">
+	<h3> ANIME PORTFOLIO </h3>
+	<p> A creative project featuring anime-inspired designs, posters, and artwork created using digital tools.</p>
 	</section>
-
 
 	<section id="CONTACTS">
 	<h4> CONTACT ME </h4>
 
-		
 	<form action="/action_page.php" method="get">
   			<label for="fname"> Name:</label>
-  			<input type="text" id="fname" name="fname"><br><br>
-  			<label for="lname"> Email:</label>
-  			<input type="text" id="lname" name="lname"><br><br>
-  			 <label for="lname"> Message:</label>
-  			<input type="text" id="lname" name="lname"><br><br>
+  			<input type="text" id="fname" name="fname">
+
+  			<label for="email"> Email:</label>
+  			<input type="text" id="email" name="email">
+
+  			 <label for="message"> Message:</label>
+  			<input type="text" id="message" name="message">
+
   			<input type="submit" value="Submit">
 		</form>
 	</section>
@@ -56,9 +71,29 @@
 	<footer>
 		&copy;2025 Your Name
 	</footer>
+
+	<script>
+		document.addEventListener("DOMContentLoaded", function () {
+			const form = document.querySelector("form");
+			const fname = document.getElementById("fname");
+			const email = document.getElementById("email");
+			const message = document.getElementById("message");
+
+			form.addEventListener("submit", function (event) {
+				event.preventDefault(); 
+
+				// Check if any field is empty
+				if (fname.value.trim() === "" || email.value.trim() === "" || message.value.trim() === "") {
+					alert("Please fill all fields!");
+					return; 
+				}
+
+				// If not empty → success message
+				alert("Thank you for your message!");
+
+				form.reset();
+			});
+		});
+	</script>
 </body>
 </html>
-
-
-
-

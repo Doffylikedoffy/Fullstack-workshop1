@@ -1,4 +1,4 @@
-/* GENERAL STYLE */
+
 body {
     margin: 0;
     padding: 0;
@@ -7,10 +7,10 @@ body {
     color: #333;
 }
 
-/* HEADER WITH VIDEO BACKGROUND */
+
 header {
     position: relative;
-    height: 350px;                 /* Adjust height as you like */
+    height: 350px;
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -21,19 +21,19 @@ header {
     z-index: 1;
 }
 
-/* VIDEO STYLE */
+
 .header-video {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover;            /* Perfect fills without distortion */
-    z-index: -1;                  /* Send behind text */
-    opacity: 0.65;                /* Make text readable */
+    object-fit: cover;
+    z-index: -1;
+    opacity: 0.65;
 }
 
-/* OPTIONAL DARK OVERLAY (makes text clearer) */
+
 header::after {
     content: "";
     position: absolute;
@@ -45,14 +45,14 @@ header::after {
     z-index: -1;
 }
 
-/* HEADER TEXT */
+
 header h1 {
     margin: 0;
     font-size: 32px;
     font-weight: bold;
 }
 
-/* NAVIGATION */
+
 nav ul {
     list-style: none;
     margin: 20px 0 0 0;
@@ -78,7 +78,7 @@ nav a:hover {
     border-radius: 5px;
 }
 
-/* SECTION STYLE */
+
 section {
     padding: 40px;
     margin: 20px auto;
@@ -88,16 +88,23 @@ section {
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
-/* PROJECT IMAGE */
+
 section img {
     width: 100%;
-    max-width: 500px;
+    max-width: 350px;     
     border-radius: 8px;
     display: block;
     margin-bottom: 20px;
 }
 
-/* FORM STYLE */
+
+section h3 {
+    margin-top: 0;
+    font-size: 22px;
+    color: #222;
+}
+
+
 form {
     display: flex;
     flex-direction: column;
@@ -131,7 +138,7 @@ input[type="submit"]:hover {
     background-color: #444;
 }
 
-/* RESPONSIVE */
+
 @media (max-width: 768px) {
     header {
         height: 280px;
